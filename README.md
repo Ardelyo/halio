@@ -1,27 +1,20 @@
-<div align="center">
+<p align="center"><a href="https://ardelyo.github.io/halio/cek.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/lukis/banner-diam.webp"><img align="top" width="100%" src="docs/lukis/banner.webp" alt="eh, cek dulu. Halio, teman cek pesan buat keluarga, sebelum telanjur dibagikan."></picture></a><a href="https://ardelyo.github.io/halio/cek.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/lukis/cara-kerja-diam.webp"><img align="top" width="100%" src="docs/lukis/cara-kerja.webp" alt="Cara kerja Halio. 1, terusin: pesan, foto, tautan, atau berkas lewat Telegram, web, atau ekstensi. 2, bersihin: nomor, NIK, dan email dihapus dulu. 3, periksa: dicocokkan ke pemeriksa fakta dan buletin resmi, bisa tanpa internet. 4, jawab: kode yang memutuskan, bukan AI, lalu jadi kartu bersumber buat grup."></picture></a></p>
 
-<img src="web/icons/icon.svg" alt="Logo Halio" width="84" height="84">
+<p align="center">
+  <a href="https://ardelyo.github.io/halio/cek.html"><b>Coba cek pesan</b></a> &nbsp;·&nbsp;
+  <a href="https://youtu.be/s2EMpZI2r4g"><b>Tonton demo</b></a> &nbsp;·&nbsp;
+  <a href="docs/submission/UNTUK_JURI.md"><b>Panduan untuk juri</b></a> &nbsp;·&nbsp;
+  <a href="docs/presentasi/Halio_Deck_Juri.pdf"><b>Slide</b></a> &nbsp;·&nbsp;
+  <a href="docs/README.md"><b>Semua dokumen</b></a>
+</p>
 
-# halio.
+Nenek pernah merasa bersalah karena ikut menyebarkan hoaks. Cucunya lalu membuat **Halio**: teman yang memeriksa pesan sebelum dibagikan. **Berhenti sebentar. Tanya Halio. Baru bagikan.**
 
-**Teman cek pesan untuk keluarga Indonesia.**<br>
-Berhenti sebentar. Tanya Halio. Baru bagikan.
+Kartika Cyber Hackathon 2026, kategori Siber Sosial. Dibuat oleh Ardellio S. A. Statusnya masih purwarupa, rilis terakhir [v0.2.1-luring](https://github.com/Ardelyo/halio/releases/tag/v0.2.1-luring).
 
-[![CI](https://github.com/Ardelyo/halio/actions/workflows/ci.yml/badge.svg)](https://github.com/Ardelyo/halio/actions/workflows/ci.yml)
-[![Lisensi: Apache 2.0](https://img.shields.io/badge/lisensi-Apache%202.0-0B4EA2)](LICENSE)
-![Python 3.12](https://img.shields.io/badge/python-3.12-0B4EA2)
-![Status: purwarupa](https://img.shields.io/badge/status-purwarupa-B54708)
-![Tes: 319 lulus](https://img.shields.io/badge/tes-319%20lulus-067647)
-![Tanda tangan: Ed25519](https://img.shields.io/badge/tanda%20tangan-Ed25519-014BAA)
-![Mode luring](https://img.shields.io/badge/mode-luring%20tanpa%20AI-014BAA)
+[![CI](https://github.com/Ardelyo/halio/actions/workflows/ci.yml/badge.svg)](https://github.com/Ardelyo/halio/actions/workflows/ci.yml) [![Tes: 319 lulus](https://img.shields.io/badge/tes-319%20lulus-1533D1?style=flat-square)](.github/workflows/ci.yml) [![Lisensi: Apache 2.0](https://img.shields.io/badge/lisensi-Apache%202.0-1533D1?style=flat-square)](LICENSE)
 
-[Tonton video demo](https://youtu.be/s2EMpZI2r4g) · [Coba sekarang](#coba-sekarang) · [Panduan untuk juri](docs/submission/UNTUK_JURI.md) · [Slide (PDF)](docs/presentasi/Halio_Deck_Juri.pdf) · [Rilis v0.2.1-luring](https://github.com/Ardelyo/halio/releases/tag/v0.2.1-luring) · [Semua dokumen](docs/README.md)
-
-<img src="docs/submission/thumbnail_kolase.jpg" alt="Halio: berhenti sebentar, cek dulu. Kolase foto Nenek dan cucunya memakai Halio." width="760">
-
-*Kartika Cyber Hackathon 2026 · Kategori Siber Sosial · dibuat oleh Ardellio S. A.*
-
-</div>
+<img src="docs/submission/thumbnail_kolase.jpg" alt="Halio: berhenti sebentar, cek dulu. Kolase foto Nenek dan cucunya memakai Halio." width="100%">
 
 ## Masalah
 
@@ -31,12 +24,10 @@ Pesan berantai menyebar di grup keluarga karena orang peduli, bukan karena bodoh
 
 Ibu atau Bapak cukup **meneruskan** pesan yang meragukan ke Halio lewat Telegram atau web. Halio menjawab dalam bahasa sehari-hari:
 
-| | Yang diterima pengguna |
-|---|---|
-| 🔊 | **Pesan suara** yang ramah untuk orang tua |
-| 🖼️ | **Kartu Halio** seukuran WhatsApp untuk meluruskan di grup keluarga |
-| 📎 | **Sumber bernama** dari pemeriksa fakta atau lembaga resmi, bisa dibuka |
-| 🧠 | **Trik manipulasi** yang dipakai pesan itu, supaya belajar mengenalinya |
+- **Pesan suara** yang ramah untuk orang tua.
+- **Kartu Halio** seukuran WhatsApp untuk meluruskan di grup keluarga.
+- **Sumber bernama** dari pemeriksa fakta atau lembaga resmi, bisa dibuka.
+- **Trik manipulasi** yang dipakai pesan itu, supaya belajar mengenalinya.
 
 Bila belum ada pemeriksaan, Halio berkata jujur: **"Halio tidak mau menebak"**, lalu menawarkan pemeriksa manusia.
 
@@ -119,6 +110,12 @@ Dari cek-cek warga itu, **Radar Ketahanan Kognitif** menunjukkan kepada analis k
 
 ## Cara kerja
 
+**AI hanya mencari dan membaca bukti. Vonis diputuskan kode.** Kutipan disalin kode dari halaman yang dibuka kode, lalu dicocokkan ulang kata per kata. Kalimat yang tidak didukung kutipan dibuang.
+
+<details>
+<summary><b>Diagram lengkap: dari pesan masuk sampai kartu bertanda tangan</b></summary>
+<br>
+
 ```mermaid
 flowchart TD
     IN["Pesan / foto / tautan / berkas<br>(Telegram · Web PWA · Ekstensi)"] --> PII["Hapus data pribadi<br>nomor · NIK · email · tautan"]
@@ -135,10 +132,9 @@ flowchart TD
     RAD -.-> CHK
 ```
 
+</details>
+
 <p align="center"><img src="docs/img/dua-jalur.svg" alt="Dua jalur: T1 luring tanpa AI dan T2 opsional dengan AI, keduanya diputuskan kode" width="900"></p>
-
-
-**AI hanya mencari dan membaca bukti. Vonis diputuskan kode.** Kutipan disalin kode dari halaman yang dibuka kode, lalu dicocokkan ulang kata per kata. Kalimat yang tidak didukung kutipan dibuang.
 
 ## Lima keadaan jawaban
 
@@ -167,14 +163,13 @@ Ada lima keadaan karena kabar yang benar tidak boleh dicap hoaks, dan tidak ada 
 
 <p align="center"><img src="docs/img/riwayat-evaluasi.svg" alt="Riwayat evaluasi: recall holdout 81, 88, 100 persen; salah tuduh 11, 1, 0" width="900"></p>
 
-
 | Angka | Arti | Sumber |
 |---|---|---|
 | **319** | Tes otomatis lulus, dijalankan CI pada setiap perubahan | [CI](.github/workflows/ci.yml) |
 | **0 dari 76** | Pernyataan benar atau belum dikenal yang salah dicap "terbukti salah" (dua set uji tulisan tim; batas atas 95%: 4,8%) | [eval/RESULTS.md](eval/RESULTS.md) |
 | **0 dari 1.043** | Judul TurnBackHoax berlabel BENAR atau KLARIFIKASI yang salah dicap "terbukti salah", pada sampel publik yang tidak dipakai menyetel Halio (satu kesalahan ditemukan lalu diperbaiki, lihat catatan di laporan) | [eval/PUBLIC_RESULTS.md](eval/PUBLIC_RESULTS.md) |
 | **0 dari 197** | Judul TurnBackHoax berlabel BENAR atau KLARIFIKASI yang salah dicap "terbukti salah", pada sampel 3.700 judul diuji ulang dengan korpus 10 entri (13 Nov, commit beku, batas atas 95%: 1,9%) | [eval/PUBLIC_RECHECK.md](eval/PUBLIC_RECHECK.md) |
-| **0 dari 27** | Rilis resmi TNI dan Kemhan yang salah dicap "terbukti salah" (n kecil, batas atas 95%: 12,5%). **3 dari 27 melewati ambang skor dan hanya tertahan oleh penjaga inti klaim**; 12 dijawab "tidak yakin" dan 15 "belum ada pemeriksaan" | [eval/RESMI_TNI_RESULTS.md](eval/RESMI_TNI_RESULTS.md) |
+| **0 dari 27** | Rilis resmi TNI dan Kemhan yang salah dicap "terbukti salah" (n kecil, batas atas 95%: 12,5%). **6 dari 27 melewati ambang skor dan hanya tertahan oleh penjaga inti klaim**; 9 dijawab "tidak yakin", 17 "belum ada pemeriksaan", dan 1 "sejalan dengan sumber" | [eval/RESMI_TNI_RESULTS.md](eval/RESMI_TNI_RESULTS.md) |
 | **10 dari 636** | Judul `[SALAH]` TurnBackHoax (Mafindo, 2022) **dalam cakupan korpus** yang dikenali, semuanya sesuai topik (10 dari 10). Cakupan rendah (1,6%) karena korpus sengaja sempit; angka ini jujur dan bersih, tidak dipakai menyetel apa pun | [eval/PUBLIC_SCOPE_RESULTS.md](eval/PUBLIC_SCOPE_RESULTS.md) |
 | **100%** | Recall parafrase hoaks pada set holdout. **Disetel setelah melihat kegagalan, jadi bukan estimasi akurasi** (sebelumnya 88%) | [eval/RESULTS.md](eval/RESULTS.md) |
 | **≈2 ms** | Median satu cek lokal tanpa AI di laptop pengembang (ARM64): 300 pemanggilan, korpus 35 entri, forensik ikut jalan, p95 3,7 ms (20 Nov 2026). Sebelumnya 0,5 ms pada korpus 10 entri | [Arsitektur](docs/ARCHITECTURE.md) |
@@ -341,7 +336,7 @@ Halio dapat memantau **23 feed terbuka** (berita, cek fakta, sumber resmi) hampi
 ```
 backend/halio/       pipeline cek (klaim, PII, retrieval, mesin bukti, vonis), kartu, suara, Radar, kanal
 backend/halio/ingest/  sensor: polling feed terbuka dan laporan cakupan
-backend/tests/       273 tes otomatis
+backend/tests/       tes otomatis
 data/debunks.json    korpus bantahan bersumber
 eval/                set uji dan evaluasi (tingkat salah tuduh hoaks)
 web/                 PWA cek pesan, Radar, laporan analis, feed simulasi
@@ -367,3 +362,13 @@ Pilih jalur sesuai kebutuhan. Peta lengkap beserta jenis tiap dokumen ada di [do
 Sesuai Rulebook §N, HKI atas karya ini tetap milik tim. Kode dan dokumen di repo ini dirilis dengan [Lisensi Apache 2.0](LICENSE). Lisensi ini tidak mengalihkan HKI. Penyelenggara tetap berhak menampilkan dan memublikasikan karya untuk keperluan lomba, dan PUSSIBERAD dapat mengadopsi idenya melalui diskusi dengan tim (Rulebook §N).
 
 Komponen pihak ketiga (pustaka, API, model, font, sumber korpus) memakai lisensi masing-masing; lihat [Atribusi pihak ketiga](docs/THIRD_PARTY.md). Isi artikel sumber bantahan tidak termasuk dalam lisensi ini: korpus hanya memuat ringkasan kata sendiri dan tautan.
+
+<p align="center"><a href="https://github.com/Ardelyo"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/lukis/penutup-diam.webp"><img align="top" width="100%" src="docs/lukis/penutup.webp" alt="masih ada lagi. Repo Ardellio lainnya ada di bawah."></picture></a></p>
+
+- [**Trido**](https://github.com/Ardelyo/trido): teach out loud. Papan tulis AI yang jalan pakai suara.
+- [**OurCreativity**](https://github.com/Ardelyo/ourcreativity): bikin bareng. Komunitas kreator dan developer muda.
+- [**Hidro**](https://github.com/Ardelyo/hidro-web): ngomong aja. Asisten suara buat laptop Windows.
+- [**KursorIn**](https://github.com/Ardelyo/kursorin2): mouse pensiun. Kursor yang jalan pakai kepala, mata, dan tangan.
+- [**repomd**](https://github.com/Ardelyo/repomd): satu repo, satu file. Seisi repo jadi satu Markdown.
+
+<sub>Gambarnya dilukis pakai kode Python, dibantu AI. Foto arsip: perempuan dengan mistar hitung, NASA (GRC-1951-C-27174); rumput oleh Alfred Stieglitz, Art Institute of Chicago. Pemakaian foto bukan berarti didukung lembaganya.</sub>
