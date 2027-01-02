@@ -367,7 +367,6 @@ Komponen pihak ketiga (pustaka, API, model, font, sumber korpus) memakai lisensi
 
 - [**Trido**](https://github.com/Ardelyo/trido): teach out loud. Papan tulis AI yang jalan pakai suara.
 - [**OurCreativity**](https://github.com/Ardelyo/ourcreativity): bikin bareng. Komunitas kreator dan developer muda.
-- [**Hidro**](https://github.com/Ardelyo/hidro-web): ngomong aja. Asisten suara buat laptop Windows.
 - [**KursorIn**](https://github.com/Ardelyo/kursorin2): mouse pensiun. Kursor yang jalan pakai kepala, mata, dan tangan.
 - [**repomd**](https://github.com/Ardelyo/repomd): satu repo, satu file. Seisi repo jadi satu Markdown.
 
